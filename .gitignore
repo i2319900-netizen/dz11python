@@ -1,0 +1,5 @@
+# большие файлы данных в репозиторий не входят, ссылки в README
+botsv1.WinEventLog-Security.json.gz
+botsv1.stream-dns.json.gz
+botsv1.suricata.json.gz
+.ipynb_checkpoints/

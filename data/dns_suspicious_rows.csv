@@ -1,0 +1,18 @@
+_time,src_ip,dest_ip,query,name{},message_type{},reply_code{},record_type,query_type{},answer,bytes,time,is_query,domain
+2016-08-24 11:15:12.916 MDT,192.168.250.20,156.154.145.182,cerberhhyed5frqa.xmfir0.win,-,QUERY,-,A,A,-,112,2016-08-24 11:15:12,True,cerberhhyed5frqa.xmfir0.win
+2016-08-24 11:15:12.816 MDT,192.168.250.20,192.228.79.201,cerberhhyed5frqa.xmfir0.win,-,QUERY,-,A,A,-,112,2016-08-24 11:15:12,True,cerberhhyed5frqa.xmfir0.win
+2016-08-24 11:15:12.668 MDT,192.168.250.20,8.8.8.8,cerberhhyed5frqa.xmfir0.win,-,QUERY,-,A,A,-,112,2016-08-24 11:15:12,True,cerberhhyed5frqa.xmfir0.win
+2016-08-24 11:15:12.668 MDT,192.168.250.100,192.168.250.20,cerberhhyed5frqa.xmfir0.win,-,QUERY,-,A,A,-,90,2016-08-24 11:15:12,True,cerberhhyed5frqa.xmfir0.win
+2016-08-24 10:49:24.337 MDT,192.168.250.100,192.168.250.20,-,ipinfo.io,-,NoError,-,-,"['54.148.194.58', '52.43.19.222', '54.148.194.58', '52.43.19.222']",118,2016-08-24 10:49:24,False,ipinfo.io
+2016-08-24 10:49:24.337 MDT,192.168.250.20,8.8.8.8,-,ipinfo.io,-,NoError,-,-,"['54.148.194.58', '52.43.19.222', '54.148.194.58', '52.43.19.222']",140,2016-08-24 10:49:24,False,ipinfo.io
+2016-08-24 10:49:24.308 MDT,192.168.250.20,8.8.8.8,ipinfo.io,-,QUERY,-,A,A,-,76,2016-08-24 10:49:24,True,ipinfo.io
+2016-08-24 10:49:24.308 MDT,192.168.250.100,192.168.250.20,ipinfo.io,-,QUERY,-,A,A,-,54,2016-08-24 10:49:24,True,ipinfo.io
+2016-08-24 10:48:12.590 MDT,192.168.250.100,192.168.250.20,-,solidaritedeproximite.org,-,NoError,-,-,"['37.187.37.150', '37.187.37.150']",118,2016-08-24 10:48:12,False,solidaritedeproximite.org
+2016-08-24 10:48:12.590 MDT,192.168.250.20,8.8.8.8,-,solidaritedeproximite.org,-,NoError,-,-,"['37.187.37.150', '37.187.37.150']",140,2016-08-24 10:48:12,False,solidaritedeproximite.org
+2016-08-24 10:48:12.267 MDT,192.168.250.20,8.8.8.8,solidaritedeproximite.org,-,QUERY,-,A,A,-,108,2016-08-24 10:48:12,True,solidaritedeproximite.org
+2016-08-24 10:48:12.267 MDT,192.168.250.100,192.168.250.20,solidaritedeproximite.org,-,QUERY,-,A,A,-,86,2016-08-24 10:48:12,True,solidaritedeproximite.org
+2016-08-10 16:11:30.488 MDT,192.168.250.20,8.8.8.8,-,jumpingcrab.com,-,NoError,-,-,-,248,2016-08-10 16:11:30,False,jumpingcrab.com
+2016-08-10 16:11:30.429 MDT,192.168.250.20,8.8.8.8,prankglassinebracket.jumpingcrab.com,-,QUERY,-,AAAA,AAAA,-,130,2016-08-10 16:11:30,True,prankglassinebracket.jumpingcrab.com
+2016-08-10 16:11:23.579 MDT,192.168.250.20,8.8.8.8,http://prankglassinebracket.jumpingcrab,-,QUERY,-,A,A,-,136,2016-08-10 16:11:23,True,http://prankglassinebracket.jumpingcrab
+2016-08-10 16:06:21.440 MDT,192.168.250.20,8.8.8.8,-,prankglassinebracket.jumpingcrab.com,-,NoError,-,-,"['23.22.63.114', '23.22.63.114']",162,2016-08-10 16:06:21,False,prankglassinebracket.jumpingcrab.com
+2016-08-10 16:06:21.377 MDT,192.168.250.20,8.8.8.8,prankglassinebracket.jumpingcrab.com,-,QUERY,-,A,A,-,130,2016-08-10 16:06:21,True,prankglassinebracket.jumpingcrab.com
